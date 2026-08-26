@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FaceIn | AI Powered Attendance System</title>
+  <meta name="description" content="FaceIn revolutionizes classrooms with AI face and voice biometric attendance.">
+  <link rel="stylesheet" href="{{ url_for('static',filename='css/styles.css')}}">
+  <link rel="icon" href="{{ url_for('static',filename='img/logo.png')}}" type="image/png">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="container">
+      <div class="logo">
+        <img src="{{ url_for('static',filename='img/logo.png')}}" alt="Facein logo" class="logo-mark">
+        <div class="logo-text">FaceIn</div>
+      </div>
+      <div class="nav-links">
+        <a href="#">Home</a>
+        <a href="#features">Features</a>
+        <a href="#journey">Journey</a>
+        <a href="#tech">Tech Stack</a>
+      </div>
+      <div class="nav-cta">
+        <a href="http://facein-main.streamlit.app" class="btn-pill">
+          Start AI Attendance
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M9 5l7 7-7 7" />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="container">
+      <div class="hero-content">
+        <div class="badge">Welcome to FaceIn</div>
+        <h1>AI Powered<br>Attendance <span>System</span></h1>
+        <p>Revolutionizing the classroom with next-gen computer vision and voice biometrics. Trusted by educators for speed, accuracy, and security.</p>
+        <div class="hero-actions">
+          <a href="http://facein-main.streamlit.app" class="btn-cta">
+            Start AI Attendance
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+              <path d="M9 5l7 7-7 7" />
+            </svg>
+          </a>
+          <a href="#journey" class="link-action">Explore Journey</a>
+        </div>
+        <div class="hero-quick-links">
+          <a href="#features" class="hero-quick-link">Features</a>
+          <span class="hero-quick-divider">·</span>
+          <a href="#tech" class="hero-quick-link">Tech Stack</a>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="floating-card">
+          <h4>Attendance</h4>
+          <div class="stat">99.8%</div>
+          <p class="card-stat-text">Recognition accuracy</p>
+        </div>
+
+        <div class="phone-mockup">
+          <div class="scan-line"></div>
+          <div class="face-icon">👤</div>
+        </div>
+
+        <div class="floating-card">
+          <h4>Time Saved</h4>
+          <div class="stat">10x</div>
+          <p class="card-stat-text">Faster roll calls</p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section id="features" class="features">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">— Features —</div>
+        <h2>Innovative Features</h2>
+      </div>
+      <div class="feature-grid">
+        <div class="feature-card reveal" data-delay="1">
+          <div class="f-icon-box">📸</div>
+          <h3>AI Face Analysis</h3>
+          <p>Advanced neural networks recognize every student's face from a single class photo, making attendance instant and accurate.</p>
+        </div>
+        <div class="feature-card reveal" data-delay="2">
+          <div class="f-icon-box">🎙️</div>
+          <h3>Sequential Voice ID</h3>
+          <p>Students say "Present" one-by-one, and our audio-AI matches their voice biometrics against stored embeddings in real-time.</p>
+        </div>
+        <div class="feature-card reveal" data-delay="3">
+          <div class="f-icon-box">📱</div>
+          <h3>QR-Driven Roster</h3>
+          <p>Course codes generate unique QR codes for instant student enrollment. No more manual entry or data management headaches.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="journey" class="teacher-flow">
+    <div class="container flow-container">
+      <div class="section-header reveal">
+        <div class="section-tag">— Workflow —</div>
+        <h2>The Teacher's Journey</h2>
+      </div>
+
+      <div class="flow-step reveal-left">
+        <div class="flow-content">
+          <span class="step-badge">Step 01</span>
+          <h3>Secure Login</h3>
+          <p>Start your session with our high-security authentication portal. Your data is encrypted and synced across all your devices.</p>
+        </div>
+        <div class="flow-image">
+            <img src="{{ url_for('static',filename='img/demo/Teacher_login.png')}}" alt="Login">
+        </div>
+      </div>
+
+      <div class="flow-step reveal-right">
+        <div class="flow-content">
+          <span class="step-badge">Step 02</span>
+          <h3>Interactive Dashboard</h3>
+          <p>Manage all your subjects, attendance logs, and student rosters from a single, beautiful unified stream.</p>
+        </div>
+        <div class="flow-image">
+            <img src="{{ url_for('static',filename='img/demo/Teacher_dashboard.png')}}" alt="Dashboard">
+        </div>
+      </div>
+
+      <div class="flow-step reveal-left">
+        <div class="flow-content">
+          <span class="step-badge">Step 03</span>
+          <h3>Course Management</h3>
+          <p>Creating a new subject is a breeze. Just name it, and FaceIn generates everything you need to start tracking.</p>
+        </div>
+        <div class="flow-image">
+            <img src="{{ url_for('static',filename='img/demo/manage_subjects.png')}}" alt="Subjects">
+        </div>
+      </div>
+
+      <div class="flow-step reveal-right">
+        <div class="flow-content">
+          <span class="step-badge">Step 04</span>
+          <h3>FaceID Attendance</h3>
+          <p>Use high-speed computer vision to scan the entire room. Our AI identifies every student from a single class photo in milliseconds.</p>
+        </div>
+        <div class="flow-image">
+            <img src="{{ url_for('static',filename='img/demo/upload_photo_dialog.png')}}" alt="Upload Photo">
+        </div>
+      </div>
+
+      <div class="flow-step reveal-left">
+        <div class="flow-content">
+          <span class="step-badge">Step 05</span>
+          <h3>Voice ID Attendance</h3>
+          <p>Switch to voice mode for a futuristic roll-call. Students speak sequentially, and our AI matches their unique voice signatures.</p>
+        </div>
+        <div class="flow-image">
+            <img src="{{ url_for('static',filename='img/demo/voice_attendance.png')}}" alt="Voice Attendance">
+        </div>
+      </div>
+
+      <div class="flow-step reveal-right">
+        <div class="flow-content">
+          <span class="step-badge">Step 06</span>
+          <h3>Actionable Records</h3>
+          <p>Review and manage historical logs. View confidence scores, download CSV reports, and track long-term attendance trends.</p>
+        </div>
+        <div class="flow-image">
+            <img src="{{ url_for('static',filename='img/demo/attendance_history.png')}}" alt="Attendance History">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="tech" class="tech-stack">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag section-tag-brass">— Our Backend —</div>
+        <h2>Advanced Tech Stack</h2>
+      </div>
+      <div class="tech-grid">
+        <div class="tech-card reveal" data-delay="1">
+          <div class="t-icon">⚡</div>
+          <div class="tech-info">
+            <h4>Streamlit & Flask</h4>
+            <p>Reactive frontend architecture paired with a robust Flask landing layer.</p>
+          </div>
+          <span class="tech-tag">Platform</span>
+        </div>
+        <div class="tech-card reveal" data-delay="2">
+          <div class="t-icon">👁️</div>
+          <div class="tech-info">
+            <h4>Face Registration</h4>
+            <p>Leveraging FaceRecognition and Dlib for high-fidelity facial biometrics.</p>
+          </div>
+          <span class="tech-tag">Vision AI</span>
+        </div>
+        <div class="tech-card reveal" data-delay="3">
+          <div class="t-icon">🎙️</div>
+          <div class="tech-info">
+            <h4>Voice Embeddings</h4>
+            <p>Utilizing Resemblyzer and Librosa for unique student voice signatures.</p>
+          </div>
+          <span class="tech-tag">Audio AI</span>
+        </div>
+        <div class="tech-card reveal" data-delay="4">
+          <div class="t-icon">☁️</div>
+          <div class="tech-info">
+            <h4>Supabase Cloud</h4>
+            <p>Real-time PostgreSQL infrastructure with secure auth and sync.</p>
+          </div>
+          <span class="tech-tag">Storage</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="student-journey" class="teacher-flow alt">
+    <div class="container flow-container">
+      <div class="section-header reveal">
+        <div class="section-tag">— Workflow —</div>
+        <h2>The Student's Journey</h2>
+      </div>
+
+      <div class="flow-step reveal-left">
+        <div class="flow-content">
+          <span class="step-badge">Phase 01</span>
+          <h3>Instant Enrollment</h3>
+          <p>Students join courses in seconds using unique QR codes or course links provided by their teachers. No tedious sign-up forms.</p>
+        </div>
+        <div class="flow-image">
+            <img src="{{ url_for('static',filename='img/demo/Home_page.png')}}" alt="Home Page">
+        </div>
+      </div>
+
+      <div class="flow-step reveal-right">
+        <div class="flow-content">
+          <span class="step-badge">Phase 02</span>
+          <h3>Biometric Registration</h3>
+          <p>Students register their FaceID and VoiceID once. Our AI securely stores these biometrics for all future class sessions.</p>
+        </div>
+        <div class="flow-image">
+            <img src="{{ url_for('static',filename='img/demo/login_using_faceScan.png')}}" alt="Face Scan login">
+        </div>
+      </div>
+
+      <div class="flow-step reveal-left">
+        <div class="flow-content">
+          <span class="step-badge">Phase 03</span>
+          <h3>Personal Dashboard</h3>
+          <p>A unified view for students to track their attendance percentage across all subjects and receive real-time updates.</p>
+        </div>
+        <div class="flow-image">
+            <img src="{{ url_for('static',filename='img/demo/Student_dashboard.png')}}" alt="Student Dashboard">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="purple-section">
+    <div class="container reveal">
+      <h2>Ready to upgrade your classroom?</h2>
+      <p>Join thousands of educators who have simplified their day with FaceIn. The smartest AI powered attendance system is just one click away.</p>
+      <a href="http://facein-main.streamlit.app" class="btn-white">
+        Start AI Attendance Now
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M9 5l7 7-7 7" />
+        </svg>
+      </a>
+    </div>
+  </section>
+
+  <footer class="main-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="logo">
+            <div class="logo-mark">F</div>
+            <div class="logo-text">FaceIn</div>
+          </div>
+          <p>The next generation of classroom management, powered by advanced AI biometrics. Join the future of education today.</p>
+        </div>
+
+        <div class="footer-links">
+          <h4>Product</h4>
+          <ul>
+            <li><a href="#features">AI Attendance</a></li>
+            <li><a href="#features">Smart Roster</a></li>
+            <li><a href="#tech">Tech Stack</a></li>
+            <li><a href="#student-journey">Student Portal</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links">
+          <h4>Experience</h4>
+          <ul>
+            <li><a href="#journey">Teacher Journey</a></li>
+            <li><a href="#student-journey">Student Journey</a></li>
+            <li><a href="#features">Voice ID Roll-call</a></li>
+            <li><a href="#features">FaceID Scan</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">How it Works</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Use</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 FaceIn AI. Built with ❤️ for educators everywhere.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('animated');
+            observer.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.15 }
+    );
+
+    document
+      .querySelectorAll('.reveal, .reveal-left, .reveal-right')
+      .forEach((el) => observer.observe(el));
+  </script>
+</body>
+</html>
